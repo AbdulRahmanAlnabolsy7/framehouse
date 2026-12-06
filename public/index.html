@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Framehouse — Small edition wall art</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <a class="brand" href="/">FRAME<span>HOUSE</span></a>
+    <nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#tracking">Track order</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="kicker">Collection No. 01  /  30 × 40 cm</p><h1>Art to make<br> a wall <em>yours.</em></h1>
+      <p>Three framed prints in warm earth tones, rich blues, and quiet greens.</p>
+      <a class="action" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-art" aria-hidden="true"><div class="art terra"></div></div>
+    </section>
+    <div class="shop" id="collection">
+      <section aria-labelledby="collection-title"><p class="kicker">The first edition</p><h2 id="collection-title">Find your frame</h2><p id="catalog-error" role="status"></p><div class="products" id="products"></div></section>
+      <aside class="basket" aria-labelledby="basket-title"><p class="kicker">Checkout preview</p><h2 id="basket-title">Your bag</h2><p id="cart-empty">Your bag is empty.</p><ul id="cart"></ul><p class="total"><strong>Subtotal</strong><span id="total">EGP 0</span></p><button id="buy" disabled>Place demo order</button><p class="notice">Portfolio demo · no payment or shipping.</p><p id="checkout-message" role="status"></p></aside>
+    </div>
+    <section class="tracking" id="tracking" aria-labelledby="tracking-title"><div><p class="kicker">Order tracker</p><h2 id="tracking-title">Follow your order</h2><p>Enter the tracking code from your demo checkout.</p></div>
+      <div><form id="track-form"><label for="code">Tracking code</label><div class="tracking-input"><input id="code" name="code" type="text" autocomplete="off" spellcheck="false" maxlength="36" placeholder="e.g. 12345678-…" required><button>Track order</button></div></form><p id="tracking-message" role="status"></p><div id="result" hidden><ol id="stages" aria-label="Fulfillment progress"></ol><p id="summary"></p></div></div>
+    </section>
+  </main>
+  <footer><strong>FRAMEHOUSE</strong><span>A portfolio demo. All products and orders are fictional.</span></footer>
+</body>
+</html>

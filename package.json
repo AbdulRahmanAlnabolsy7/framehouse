@@ -1,0 +1,8 @@
+{
+  "name": "framehouse-store",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node src/server.ts", "test": "node --test test/*.test.ts", "ship": "node src/status.ts shipped", "deliver": "node src/status.ts delivered" }
+}
