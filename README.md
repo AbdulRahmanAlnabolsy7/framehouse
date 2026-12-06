@@ -4,6 +4,10 @@ A framed-poster shop portfolio demo. Browse three fictional prints, place a no-p
 
 **Stack:** TypeScript, Node.js 24+, HTTP, SQLite (`node:sqlite`), HTML/CSS/JavaScript. No npm dependencies, external services, payment, customer accounts, or personal data. SQLite is the implemented database; PostgreSQL is **not** implemented.
 
+## Storefront preview
+
+![Framehouse demo showing the print collection and shopping bag](docs/storefront.webp)
+
 ## Run locally
 
 ```sh
